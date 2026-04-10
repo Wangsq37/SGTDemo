@@ -1,0 +1,124 @@
+package: pyfg
+package path: /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/pyfg
+LD_LIBRARY_PATH= /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/pyarrow
+custom_lib_path: /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages
+Initializing pyfg...
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20260317 11:51:50.937147 2780768 str_utils.cc:263] GlobalConfig ctor: 0x14d9f3ffa920
+I20260317 11:51:50.937196 2780768 str_utils.cc:54] AVX supported
+I20260317 11:51:50.937201 2780768 str_utils.cc:56] FMA supported
+I20260317 11:51:50.937208 2780768 str_utils.cc:75] AVX-512F not supported
+I20260317 11:51:50.937212 2780768 str_utils.cc:266] support avx512: false
+I20260317 11:51:50.937217 2780768 str_utils.cc:275] will NOT use avx512
+I20260317 11:51:50.937225 2780768 base_feature.cc:593] reset global fg config
+I20260317 11:51:50.937230 2780768 str_utils.cc:263] GlobalConfig ctor: 0x14d9f96fdc80
+I20260317 11:51:50.937237 2780768 str_utils.cc:54] AVX supported
+I20260317 11:51:50.937240 2780768 str_utils.cc:56] FMA supported
+I20260317 11:51:50.937245 2780768 str_utils.cc:75] AVX-512F not supported
+I20260317 11:51:50.937249 2780768 str_utils.cc:266] support avx512: false
+I20260317 11:51:50.937253 2780768 str_utils.cc:275] will NOT use avx512
+pyfg version: 1.0.1 loaded
+W0317 11:51:53.641000 2780768 site-packages/torch/fx/_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-03-17 11:51:55,220][WARNING] SequenceIdFeature[click_50_seq__adgroup_id]  not support empty default value now. reset to zero.
+[2026-03-17 11:51:55,220][WARNING] SequenceIdFeature[click_50_seq__cate_id]  not support empty default value now. reset to zero.
+[2026-03-17 11:51:55,220][WARNING] SequenceIdFeature[click_50_seq__brand]  not support empty default value now. reset to zero.
+I20260317 11:51:55.220364 2780768 fg_handler_impl.cc:114] Feature Num: 19
+I20260317 11:51:55.220436 2780768 factory.cc:134] Registered 56 feature functions
+I20260317 11:51:55.220741 2780768 fg_handler_impl.cc:214] Parsed 19 features.
+I20260317 11:51:55.220764 2780768 fg_handler.cc:86] FgHandler (1) initialized ok, version: 1.0.1
+I20260317 11:51:55.363696 2780839 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.363715 2780838 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.368422 2780840 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.369619 2780841 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.370324 2780843 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.371019 2780844 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.373080 2780842 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260317 11:51:55.376641 2780845 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+[2026-03-17 11:51:55,414][INFO] module: model.embedding_group.seq_emb_impls.__BASE__.ec_dict.16
+
+           param             | sharding type | compute kernel | ranks
+---------------------------- | ------------- | -------------- | -----
+adgroup_id_emb               | row_wise      | fused          | [0]  
+cate_id_emb                  | row_wise      | fused          | [0]  
+brand_emb                    | row_wise      | fused          | [0]  
+click_50_seq__adgroup_id_emb | row_wise      | fused          | [0]  
+click_50_seq__cate_id_emb    | row_wise      | fused          | [0]  
+click_50_seq__brand_emb      | row_wise      | fused          | [0]  
+
+           param             | shard offsets | shard sizes  |   placement  
+---------------------------- | ------------- | ------------ | -------------
+adgroup_id_emb               | [0, 0]        | [846812, 16] | rank:0/cuda:0
+cate_id_emb                  | [0, 0]        | [12961, 16]  | rank:0/cuda:0
+brand_emb                    | [0, 0]        | [461498, 16] | rank:0/cuda:0
+click_50_seq__adgroup_id_emb | [0, 0]        | [846812, 16] | rank:0/cuda:0
+click_50_seq__cate_id_emb    | [0, 0]        | [12961, 16]  | rank:0/cuda:0
+click_50_seq__brand_emb      | [0, 0]        | [461498, 16] | rank:0/cuda:0
+
+module: model.embedding_group.emb_impls.__BASE__.ebc
+
+         param           | sharding type | compute kernel | ranks
+------------------------ | ------------- | -------------- | -----
+user_id_emb              | row_wise      | fused          | [0]  
+cms_segid_emb            | row_wise      | fused          | [0]  
+cms_group_id_emb         | row_wise      | fused          | [0]  
+final_gender_code_emb    | row_wise      | fused          | [0]  
+age_level_emb            | row_wise      | fused          | [0]  
+pvalue_level_emb         | row_wise      | fused          | [0]  
+shopping_level_emb       | row_wise      | fused          | [0]  
+occupation_emb           | row_wise      | fused          | [0]  
+new_user_class_level_emb | row_wise      | fused          | [0]  
+adgroup_id_emb           | row_wise      | fused          | [0]  
+cate_id_emb              | row_wise      | fused          | [0]  
+campaign_id_emb          | row_wise      | fused          | [0]  
+customer_emb             | row_wise      | fused          | [0]  
+brand_emb                | row_wise      | fused          | [0]  
+price_emb                | row_wise      | fused          | [0]  
+pid_emb                  | row_wise      | fused          | [0]  
+
+         param           | shard offsets |  shard sizes  |   placement  
+------------------------ | ------------- | ------------- | -------------
+user_id_emb              | [0, 0]        | [1141730, 16] | rank:0/cuda:0
+cms_segid_emb            | [0, 0]        | [98, 16]      | rank:0/cuda:0
+cms_group_id_emb         | [0, 0]        | [14, 16]      | rank:0/cuda:0
+final_gender_code_emb    | [0, 0]        | [3, 16]       | rank:0/cuda:0
+age_level_emb            | [0, 0]        | [8, 16]       | rank:0/cuda:0
+pvalue_level_emb         | [0, 0]        | [5, 16]       | rank:0/cuda:0
+shopping_level_emb       | [0, 0]        | [5, 16]       | rank:0/cuda:0
+occupation_emb           | [0, 0]        | [3, 16]       | rank:0/cuda:0
+new_user_class_level_emb | [0, 0]        | [6, 16]       | rank:0/cuda:0
+adgroup_id_emb           | [0, 0]        | [846812, 16]  | rank:0/cuda:0
+cate_id_emb              | [0, 0]        | [12961, 16]   | rank:0/cuda:0
+campaign_id_emb          | [0, 0]        | [423438, 16]  | rank:0/cuda:0
+customer_emb             | [0, 0]        | [255877, 16]  | rank:0/cuda:0
+brand_emb                | [0, 0]        | [461498, 16]  | rank:0/cuda:0
+price_emb                | [0, 0]        | [99, 16]      | rank:0/cuda:0
+pid_emb                  | [0, 0]        | [20, 16]      | rank:0/cuda:0
+/home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:860: UserWarning: `_get_pg_default_device` will be deprecated, it only stays for backward-compatiblity reason. If you need to find a device for object collectives, please use `_get_object_coll_device`. If you need to query the device types supported by group, please use `_device_capability(group)`. 
+  warnings.warn(
+/home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:904: UserWarning: Multiple backends are registered with this ProcessGroup. We cannot determine which one is the default. Returning cpu. Please consider using other APIs.
+  warnings.warn(
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-03-17 11:51:55,506][INFO] Restoring checkpoint from experiments/multi_tower_din_taobao_local/model.ckpt-2839...
+[2026-03-17 11:51:55,506][INFO] Restoring model state from experiments/multi_tower_din_taobao_local/model.ckpt-2839/model...
+/home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/torch/distributed/checkpoint/planner_helpers.py:418: FutureWarning: Please use DTensor instead and we are deprecating ShardedTensor.
+  device = getattr(value, "device", None)
+[2026-03-17 11:51:56,911][INFO] Evaluating model-2839: 30it [24.61it/s] 
+[2026-03-17 11:51:57,946][INFO] Evaluating model-2839: 70it [38.63it/s] 
+[2026-03-17 11:51:58,967][INFO] Evaluating model-2839: 110it [39.17it/s] 
+[2026-03-17 11:51:59,999][INFO] Evaluating model-2839: 150it [38.79it/s] 
+[2026-03-17 11:52:01,031][INFO] Evaluating model-2839: 190it [38.76it/s] 
+[2026-03-17 11:52:02,065][INFO] Evaluating model-2839: 230it [38.67it/s] 
+[2026-03-17 11:52:03,096][INFO] Evaluating model-2839: 270it [38.79it/s] 
+[2026-03-17 11:52:04,131][INFO] Evaluating model-2839: 310it [38.66it/s] 
+[2026-03-17 11:52:05,159][INFO] Evaluating model-2839: 350it [38.90it/s] 
+[2026-03-17 11:52:06,182][INFO] Evaluating model-2839: 390it [39.10it/s] 
+[2026-03-17 11:52:06,718][INFO] Eval Result model-2839: auc:0.637406 binary_cross_entropy:0.194557
+[2026-03-17 11:52:06,719][INFO] Evaluate Finished.
+I20260317 11:52:06.751408 2780768 fg_handler.cc:27] Destroy FgHandler (1)
+I20260317 11:52:06.751555 2780768 fg_handler.cc:38] Active custom op count: 0
+[rank0]:[W317 11:52:07.671910615 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+I20260317 11:52:07.744745 2780768 dl_loader.cc:259] ~DLLoader called, this=0x14d9f96fdc98
+I20260317 11:52:07.744808 2780768 dl_loader.cc:241] cleanup all loaded libraries: 0
+I20260317 11:52:07.744824 2780768 dl_loader.cc:259] ~DLLoader called, this=0x14d9f3ffa938
+I20260317 11:52:07.744829 2780768 dl_loader.cc:241] cleanup all loaded libraries: 0

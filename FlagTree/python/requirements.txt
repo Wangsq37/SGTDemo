@@ -1,0 +1,8 @@
+ninja
+cmake
+wheel
+GitPython
+pytest
+scipy
+filelock
+nanobind

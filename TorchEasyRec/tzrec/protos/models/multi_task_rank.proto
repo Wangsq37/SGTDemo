@@ -1,0 +1,94 @@
+syntax = "proto2";
+package tzrec.protos;
+
+import "tzrec/protos/module.proto";
+import "tzrec/protos/tower.proto";
+
+message SimpleMultiTask {
+    repeated TaskTower task_towers = 1;
+}
+
+message MMoE {
+    // mmoe expert module definition
+    required MLP expert_mlp = 1;
+    // mmoe gate module definition
+    optional MLP gate_mlp = 2;
+    // number of mmoe experts
+    required uint32 num_expert = 3 [default=3];
+    // task tower
+    repeated TaskTower task_towers = 4;
+}
+
+message DBMTL {
+    // shared bottom MaskNet module
+    optional MaskNetModule mask_net = 6;
+    // shared bottom mlp layer
+    optional MLP bottom_mlp = 1;
+    // mmoe expert mlp layer definition
+    optional MLP expert_mlp = 2;
+    // mmoe gate module definition
+    optional MLP gate_mlp = 3;
+    // number of mmoe experts
+    optional uint32 num_expert = 4 [default=3];
+    // bayes task tower
+    repeated BayesTaskTower task_towers = 5;
+}
+
+message DC2VR {
+    // shared bottom mlp layer
+    optional MLP bottom_mlp = 1;
+    // mmoe expert mlp layer definition
+    optional MLP expert_mlp = 2;
+    // mmoe gate module definition
+    optional MLP gate_mlp = 3;
+    // number of mmoe experts
+    optional uint32 num_expert = 4 [default=3];
+    // task tower
+    repeated InterventionTaskTower task_towers = 5;
+}
+
+
+
+message PLE {
+    // extraction network
+    repeated ExtractionNetwork extraction_networks = 1;
+    // task tower
+    repeated TaskTower task_towers = 2;
+}
+
+
+message DlrmHSTU {
+    // hstu config
+    required HSTU hstu = 1;
+    // multi task tower config
+    required FusionMTLTower fusion_mtl_tower = 2;
+    // max sequence length
+    required uint32 max_seq_len = 3;
+    // item embedding mlp hidden dimension
+    optional uint32 item_embedding_hidden_dim = 4 [default = 512];
+    // enables loss averaging computation globally across all ranks (total rank)
+    // instead of locally (local rank).
+    optional bool enable_global_average_loss = 5 [default = true];
+    // timestamp of sequence is ascending or descending
+    optional bool sequence_timestamp_is_ascending = 6 [default = true];
+}
+
+message PEPNet {
+    // epnet hidden units
+    optional uint32 epnet_hidden_unit = 1;
+    // activation function for epnet
+    optional float  epnet_gamma = 2 [default = 2.0];
+    // ppnet hidden units
+    repeated uint32 ppnet_hidden_units = 3;
+    // activation function for ppnet
+    optional string ppnet_activation = 4 [default = 'nn.ReLU'];
+    // ratio of dropout
+    repeated float ppnet_dropout_ratio = 5;
+    optional float  ppnet_gamma = 6 [default = 2.0];
+    // domain feature name, must is num bucket
+    optional string domain_input_name = 7;
+    // domain number for each task
+    optional uint32 task_domain_num = 8 [default = 1];
+    // task tower
+    repeated TaskTower task_towers = 9;
+}

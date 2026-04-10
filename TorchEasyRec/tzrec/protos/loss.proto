@@ -1,0 +1,32 @@
+syntax = "proto2";
+package tzrec.protos;
+
+message LossConfig {
+    oneof loss {
+        BinaryCrossEntropy binary_cross_entropy = 1;
+        SoftmaxCrossEntropy softmax_cross_entropy = 2;
+        L2Loss l2_loss = 3;
+        JRCLoss jrc_loss = 4;
+        BinaryFocalLoss binary_focal_loss = 5;
+    }
+}
+
+message BinaryCrossEntropy {
+}
+
+message SoftmaxCrossEntropy {
+    optional float label_smoothing=1 [default = 0.0];
+}
+
+message L2Loss {
+}
+
+message JRCLoss {
+    required string session_name = 1;
+    optional float alpha = 2 [default = 0.5];
+}
+
+message BinaryFocalLoss {
+    optional float gamma = 1 [default = 2.0];
+    optional float alpha = 2 [default = 0.5];
+}

@@ -1,0 +1,189 @@
+package: pyfg
+package path: /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/pyfg
+LD_LIBRARY_PATH= /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/pyarrow
+custom_lib_path: /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages
+Initializing pyfg...
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20260319 09:22:54.464052 119948 str_utils.cc:263] GlobalConfig ctor: 0x1475c3ffa920
+I20260319 09:22:54.464102 119948 str_utils.cc:54] AVX supported
+I20260319 09:22:54.464107 119948 str_utils.cc:56] FMA supported
+I20260319 09:22:54.464114 119948 str_utils.cc:75] AVX-512F not supported
+I20260319 09:22:54.464118 119948 str_utils.cc:266] support avx512: false
+I20260319 09:22:54.464123 119948 str_utils.cc:275] will NOT use avx512
+I20260319 09:22:54.464130 119948 base_feature.cc:593] reset global fg config
+I20260319 09:22:54.464135 119948 str_utils.cc:263] GlobalConfig ctor: 0x1475c8afdc80
+I20260319 09:22:54.464141 119948 str_utils.cc:54] AVX supported
+I20260319 09:22:54.464145 119948 str_utils.cc:56] FMA supported
+I20260319 09:22:54.464151 119948 str_utils.cc:75] AVX-512F not supported
+I20260319 09:22:54.464155 119948 str_utils.cc:266] support avx512: false
+I20260319 09:22:54.464159 119948 str_utils.cc:275] will NOT use avx512
+pyfg version: 1.0.1 loaded
+W0319 09:22:57.142000 119948 site-packages/torch/fx/_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-03-19 09:22:58,868][WARNING] SequenceIdFeature[click_50_seq__adgroup_id]  not support empty default value now. reset to zero.
+[2026-03-19 09:22:58,868][WARNING] SequenceIdFeature[click_50_seq__cate_id]  not support empty default value now. reset to zero.
+[2026-03-19 09:22:58,868][WARNING] SequenceIdFeature[click_50_seq__brand]  not support empty default value now. reset to zero.
+I20260319 09:22:58.868517 119948 fg_handler_impl.cc:114] Feature Num: 19
+I20260319 09:22:58.868577 119948 factory.cc:134] Registered 56 feature functions
+I20260319 09:22:58.868894 119948 fg_handler_impl.cc:214] Parsed 19 features.
+I20260319 09:22:58.868917 119948 fg_handler.cc:86] FgHandler (1) initialized ok, version: 1.0.1
+[2026-03-19 09:22:59,018][WARNING] SequenceIdFeature[click_50_seq__adgroup_id]  not support empty default value now. reset to zero.
+[2026-03-19 09:22:59,018][WARNING] SequenceIdFeature[click_50_seq__cate_id]  not support empty default value now. reset to zero.
+[2026-03-19 09:22:59,018][WARNING] SequenceIdFeature[click_50_seq__brand]  not support empty default value now. reset to zero.
+I20260319 09:22:59.019037 119948 fg_handler_impl.cc:114] Feature Num: 19
+I20260319 09:22:59.019413 119948 fg_handler_impl.cc:214] Parsed 19 features.
+I20260319 09:22:59.019446 119948 fg_handler.cc:86] FgHandler (2) initialized ok, version: 1.0.1
+I20260319 09:22:59.030062 120126 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.033327 120127 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.036054 120131 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.036875 120129 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.037061 120133 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.038960 120128 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.039444 120130 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.040874 120132 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+I20260319 09:22:59.176563 120192 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.176558 120181 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.182324 120202 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.182837 120199 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.183818 120200 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.184105 120203 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.184545 120201 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+I20260319 09:22:59.186966 120204 fg_handler.cc:19] Created executor for FgHandler(2) with 1 threads
+[2026-03-19 09:22:59,476][INFO] module: model.embedding_group.seq_emb_impls.__BASE__.ec_dict.16
+
+           param             | sharding type | compute kernel | ranks
+---------------------------- | ------------- | -------------- | -----
+adgroup_id_emb               | row_wise      | fused          | [0]  
+cate_id_emb                  | row_wise      | fused          | [0]  
+brand_emb                    | row_wise      | fused          | [0]  
+click_50_seq__adgroup_id_emb | row_wise      | fused          | [0]  
+click_50_seq__cate_id_emb    | row_wise      | fused          | [0]  
+click_50_seq__brand_emb      | row_wise      | fused          | [0]  
+
+           param             | shard offsets | shard sizes  |   placement  
+---------------------------- | ------------- | ------------ | -------------
+adgroup_id_emb               | [0, 0]        | [846812, 16] | rank:0/cuda:0
+cate_id_emb                  | [0, 0]        | [12961, 16]  | rank:0/cuda:0
+brand_emb                    | [0, 0]        | [461498, 16] | rank:0/cuda:0
+click_50_seq__adgroup_id_emb | [0, 0]        | [846812, 16] | rank:0/cuda:0
+click_50_seq__cate_id_emb    | [0, 0]        | [12961, 16]  | rank:0/cuda:0
+click_50_seq__brand_emb      | [0, 0]        | [461498, 16] | rank:0/cuda:0
+
+module: model.embedding_group.emb_impls.__BASE__.ebc
+
+         param           | sharding type | compute kernel | ranks
+------------------------ | ------------- | -------------- | -----
+user_id_emb              | row_wise      | fused          | [0]  
+cms_segid_emb            | row_wise      | fused          | [0]  
+cms_group_id_emb         | row_wise      | fused          | [0]  
+final_gender_code_emb    | row_wise      | fused          | [0]  
+age_level_emb            | row_wise      | fused          | [0]  
+pvalue_level_emb         | row_wise      | fused          | [0]  
+shopping_level_emb       | row_wise      | fused          | [0]  
+occupation_emb           | row_wise      | fused          | [0]  
+new_user_class_level_emb | row_wise      | fused          | [0]  
+adgroup_id_emb           | row_wise      | fused          | [0]  
+cate_id_emb              | row_wise      | fused          | [0]  
+campaign_id_emb          | row_wise      | fused          | [0]  
+customer_emb             | row_wise      | fused          | [0]  
+brand_emb                | row_wise      | fused          | [0]  
+price_emb                | row_wise      | fused          | [0]  
+pid_emb                  | row_wise      | fused          | [0]  
+
+         param           | shard offsets |  shard sizes  |   placement  
+------------------------ | ------------- | ------------- | -------------
+user_id_emb              | [0, 0]        | [1141730, 16] | rank:0/cuda:0
+cms_segid_emb            | [0, 0]        | [98, 16]      | rank:0/cuda:0
+cms_group_id_emb         | [0, 0]        | [14, 16]      | rank:0/cuda:0
+final_gender_code_emb    | [0, 0]        | [3, 16]       | rank:0/cuda:0
+age_level_emb            | [0, 0]        | [8, 16]       | rank:0/cuda:0
+pvalue_level_emb         | [0, 0]        | [5, 16]       | rank:0/cuda:0
+shopping_level_emb       | [0, 0]        | [5, 16]       | rank:0/cuda:0
+occupation_emb           | [0, 0]        | [3, 16]       | rank:0/cuda:0
+new_user_class_level_emb | [0, 0]        | [6, 16]       | rank:0/cuda:0
+adgroup_id_emb           | [0, 0]        | [846812, 16]  | rank:0/cuda:0
+cate_id_emb              | [0, 0]        | [12961, 16]   | rank:0/cuda:0
+campaign_id_emb          | [0, 0]        | [423438, 16]  | rank:0/cuda:0
+customer_emb             | [0, 0]        | [255877, 16]  | rank:0/cuda:0
+brand_emb                | [0, 0]        | [461498, 16]  | rank:0/cuda:0
+price_emb                | [0, 0]        | [99, 16]      | rank:0/cuda:0
+pid_emb                  | [0, 0]        | [20, 16]      | rank:0/cuda:0
+/home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:860: UserWarning: `_get_pg_default_device` will be deprecated, it only stays for backward-compatiblity reason. If you need to find a device for object collectives, please use `_get_object_coll_device`. If you need to query the device types supported by group, please use `_device_capability(group)`. 
+  warnings.warn(
+/home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:904: UserWarning: Multiple backends are registered with this ProcessGroup. We cannot determine which one is the default. Returning cpu. Please consider using other APIs.
+  warnings.warn(
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-03-19 09:23:01,867][INFO] FlagGems perceptron path is active; using FlagGems ops instead of PyTorch perceptron.
+[2026-03-19 09:24:57,930][INFO] Training Epoch 0: 0it [0.01it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.70981 total_loss: 0.70981
+[2026-03-19 09:25:07,028][INFO] Training Epoch 0: 100it [10.99it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.20252 total_loss: 0.20252
+[2026-03-19 09:25:16,152][INFO] Training Epoch 0: 200it [10.96it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19932 total_loss: 0.19932
+[2026-03-19 09:25:25,324][INFO] Training Epoch 0: 300it [10.90it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19559 total_loss: 0.19559
+[2026-03-19 09:25:34,552][INFO] Training Epoch 0: 400it [10.84it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.20277 total_loss: 0.20277
+[2026-03-19 09:25:43,394][INFO] Training Epoch 0: 500it [11.31it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.20421 total_loss: 0.20421
+[2026-03-19 09:25:52,288][INFO] Training Epoch 0: 600it [11.24it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19637 total_loss: 0.19637
+[2026-03-19 09:26:01,298][INFO] Training Epoch 0: 700it [11.10it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.20614 total_loss: 0.20614
+[2026-03-19 09:26:10,379][INFO] Training Epoch 0: 800it [11.01it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19977 total_loss: 0.19977
+[2026-03-19 09:26:19,501][INFO] Training Epoch 0: 900it [10.96it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19332 total_loss: 0.19332
+[2026-03-19 09:26:28,670][INFO] Training Epoch 0: 1000it [10.91it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19421 total_loss: 0.19421
+[2026-03-19 09:26:28,671][INFO] Saving checkpoint to experiments/multi_tower_din_taobao_local_flaggems_mlp/model.ckpt-1000...
+[2026-03-19 09:26:32,845][INFO] Saved dataloader state to experiments/multi_tower_din_taobao_local_flaggems_mlp/model.ckpt-1000/dataloader_state.json
+[2026-03-19 09:26:33,995][INFO] Evaluating Epoch-0 model-1000: 40it [35.78it/s] 
+[2026-03-19 09:26:35,240][INFO] Evaluating Epoch-0 model-1000: 90it [40.16it/s] 
+[2026-03-19 09:26:36,492][INFO] Evaluating Epoch-0 model-1000: 140it [39.94it/s] 
+[2026-03-19 09:26:37,689][INFO] Evaluating Epoch-0 model-1000: 190it [41.76it/s] 
+[2026-03-19 09:26:38,860][INFO] Evaluating Epoch-0 model-1000: 240it [42.70it/s] 
+[2026-03-19 09:26:40,033][INFO] Evaluating Epoch-0 model-1000: 290it [42.61it/s] 
+[2026-03-19 09:26:41,230][INFO] Evaluating Epoch-0 model-1000: 340it [41.80it/s] 
+[2026-03-19 09:26:42,403][INFO] Evaluating Epoch-0 model-1000: 390it [42.62it/s] 
+[2026-03-19 09:26:42,791][INFO] Eval Result Epoch-0 model-1000: auc:0.622644 binary_cross_entropy:0.195067
+[2026-03-19 09:26:51,645][INFO] Training Epoch 0: 1100it [4.35it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.18671 total_loss: 0.18671
+[2026-03-19 09:27:00,429][INFO] Training Epoch 0: 1200it [11.38it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19579 total_loss: 0.19579
+[2026-03-19 09:27:09,278][INFO] Training Epoch 0: 1300it [11.30it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19505 total_loss: 0.19505
+[2026-03-19 09:27:18,234][INFO] Training Epoch 0: 1400it [11.17it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.18648 total_loss: 0.18648
+[2026-03-19 09:27:27,275][INFO] Training Epoch 0: 1500it [11.06it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19388 total_loss: 0.19388
+[2026-03-19 09:27:36,367][INFO] Training Epoch 0: 1600it [11.00it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19854 total_loss: 0.19854
+[2026-03-19 09:27:45,498][INFO] Training Epoch 0: 1700it [10.95it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.18520 total_loss: 0.18520
+[2026-03-19 09:27:54,681][INFO] Training Epoch 0: 1800it [10.89it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19518 total_loss: 0.19518
+[2026-03-19 09:28:03,913][INFO] Training Epoch 0: 1900it [10.83it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.18891 total_loss: 0.18891
+[2026-03-19 09:28:12,798][INFO] Training Epoch 0: 2000it [11.26it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.20705 total_loss: 0.20705
+[2026-03-19 09:28:12,799][INFO] Saving checkpoint to experiments/multi_tower_din_taobao_local_flaggems_mlp/model.ckpt-2000...
+[2026-03-19 09:28:16,280][INFO] Saved dataloader state to experiments/multi_tower_din_taobao_local_flaggems_mlp/model.ckpt-2000/dataloader_state.json
+[2026-03-19 09:28:17,389][INFO] Evaluating Epoch-0 model-2000: 40it [37.10it/s] 
+[2026-03-19 09:28:18,591][INFO] Evaluating Epoch-0 model-2000: 90it [41.58it/s] 
+[2026-03-19 09:28:19,786][INFO] Evaluating Epoch-0 model-2000: 140it [41.84it/s] 
+[2026-03-19 09:28:20,984][INFO] Evaluating Epoch-0 model-2000: 190it [41.72it/s] 
+[2026-03-19 09:28:22,174][INFO] Evaluating Epoch-0 model-2000: 240it [42.02it/s] 
+[2026-03-19 09:28:23,374][INFO] Evaluating Epoch-0 model-2000: 290it [41.66it/s] 
+[2026-03-19 09:28:24,565][INFO] Evaluating Epoch-0 model-2000: 340it [41.99it/s] 
+[2026-03-19 09:28:25,758][INFO] Evaluating Epoch-0 model-2000: 390it [41.93it/s] 
+[2026-03-19 09:28:26,116][INFO] Eval Result Epoch-0 model-2000: auc:0.632838 binary_cross_entropy:0.195421
+[2026-03-19 09:28:34,994][INFO] Training Epoch 0: 2100it [4.51it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.20265 total_loss: 0.20265
+[2026-03-19 09:28:43,833][INFO] Training Epoch 0: 2200it [11.31it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19753 total_loss: 0.19753
+[2026-03-19 09:28:52,776][INFO] Training Epoch 0: 2300it [11.18it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19709 total_loss: 0.19709
+[2026-03-19 09:29:01,833][INFO] Training Epoch 0: 2400it [11.04it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.18844 total_loss: 0.18844
+[2026-03-19 09:29:10,941][INFO] Training Epoch 0: 2500it [10.98it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.18621 total_loss: 0.18621
+[2026-03-19 09:29:20,096][INFO] Training Epoch 0: 2600it [10.92it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19245 total_loss: 0.19245
+[2026-03-19 09:29:29,298][INFO] Training Epoch 0: 2700it [10.87it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19595 total_loss: 0.19595
+[2026-03-19 09:29:38,238][INFO] Training Epoch 0: 2800it [11.19it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19086 total_loss: 0.19086
+[2026-03-19 09:32:55,112][INFO] Training Epoch 0: 2839it [0.20it/s] lr_g0:0.00100 lr_g1:0.00100 lr_g2:0.00100 binary_cross_entropy:0.19773 total_loss: 0.19773
+[2026-03-19 09:32:55,113][INFO] Saving checkpoint to experiments/multi_tower_din_taobao_local_flaggems_mlp/model.ckpt-2839...
+[2026-03-19 09:32:59,271][INFO] Saved dataloader state to experiments/multi_tower_din_taobao_local_flaggems_mlp/model.ckpt-2839/dataloader_state.json
+[2026-03-19 09:33:00,404][INFO] Evaluating Epoch-0 model-2839: 40it [36.28it/s] 
+[2026-03-19 09:33:01,643][INFO] Evaluating Epoch-0 model-2839: 90it [40.34it/s] 
+[2026-03-19 09:33:02,878][INFO] Evaluating Epoch-0 model-2839: 140it [40.50it/s] 
+[2026-03-19 09:33:03,879][INFO] Evaluating Epoch-0 model-2839: 180it [39.95it/s] 
+[2026-03-19 09:33:05,122][INFO] Evaluating Epoch-0 model-2839: 230it [40.23it/s] 
+[2026-03-19 09:33:06,285][INFO] Evaluating Epoch-0 model-2839: 280it [42.97it/s] 
+[2026-03-19 09:33:07,456][INFO] Evaluating Epoch-0 model-2839: 330it [42.72it/s] 
+[2026-03-19 09:33:08,639][INFO] Evaluating Epoch-0 model-2839: 380it [42.24it/s] 
+[2026-03-19 09:33:09,224][INFO] Eval Result Epoch-0 model-2839: auc:0.637610 binary_cross_entropy:0.194454
+[2026-03-19 09:33:09,226][INFO] Train and Evaluate Finished.
+I20260319 09:33:09.256964 119948 fg_handler.cc:27] Destroy FgHandler (1)
+I20260319 09:33:09.257125 119948 fg_handler.cc:38] Active custom op count: 0
+I20260319 09:33:09.318413 119948 fg_handler.cc:27] Destroy FgHandler (2)
+I20260319 09:33:09.318499 119948 fg_handler.cc:38] Active custom op count: 0
+[rank0]:[W319 09:33:09.220824652 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+I20260319 09:33:10.299113 119948 dl_loader.cc:259] ~DLLoader called, this=0x1475c8afdc98
+I20260319 09:33:10.299173 119948 dl_loader.cc:241] cleanup all loaded libraries: 0
+I20260319 09:33:10.299192 119948 dl_loader.cc:259] ~DLLoader called, this=0x1475c3ffa938
+I20260319 09:33:10.299197 119948 dl_loader.cc:241] cleanup all loaded libraries: 0

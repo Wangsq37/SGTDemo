@@ -1,0 +1,55 @@
+package: pyfg
+package path: /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/pyfg
+LD_LIBRARY_PATH= /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages/pyarrow
+custom_lib_path: /home/azureuser/anaconda3/envs/torcheasyrec/lib/python3.11/site-packages
+Initializing pyfg...
+WARNING: Logging before InitGoogleLogging() is written to STDERR
+I20260317 11:52:20.688364 2781250 str_utils.cc:263] GlobalConfig ctor: 0x1518a3ffa920
+I20260317 11:52:20.688416 2781250 str_utils.cc:54] AVX supported
+I20260317 11:52:20.688422 2781250 str_utils.cc:56] FMA supported
+I20260317 11:52:20.688429 2781250 str_utils.cc:75] AVX-512F not supported
+I20260317 11:52:20.688433 2781250 str_utils.cc:266] support avx512: false
+I20260317 11:52:20.688437 2781250 str_utils.cc:275] will NOT use avx512
+I20260317 11:52:20.688445 2781250 base_feature.cc:593] reset global fg config
+I20260317 11:52:20.688452 2781250 str_utils.cc:263] GlobalConfig ctor: 0x1518a8afdc80
+I20260317 11:52:20.688457 2781250 str_utils.cc:54] AVX supported
+I20260317 11:52:20.688462 2781250 str_utils.cc:56] FMA supported
+I20260317 11:52:20.688467 2781250 str_utils.cc:75] AVX-512F not supported
+I20260317 11:52:20.688470 2781250 str_utils.cc:266] support avx512: false
+I20260317 11:52:20.688474 2781250 str_utils.cc:275] will NOT use avx512
+pyfg version: 1.0.1 loaded
+W0317 11:52:23.453000 2781250 site-packages/torch/fx/_symbolic_trace.py:52] is_fx_tracing will return true for both fx.symbolic_trace and torch.export. Please use is_fx_tracing_symbolic_tracing() for specifically fx.symbolic_trace or torch.compiler.is_compiling() for specifically torch.export/compile.
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[2026-03-17 11:52:25,148][WARNING] SequenceIdFeature[click_50_seq__adgroup_id]  not support empty default value now. reset to zero.
+[2026-03-17 11:52:25,148][WARNING] SequenceIdFeature[click_50_seq__cate_id]  not support empty default value now. reset to zero.
+[2026-03-17 11:52:25,148][WARNING] SequenceIdFeature[click_50_seq__brand]  not support empty default value now. reset to zero.
+I20260317 11:52:25.148558 2781250 fg_handler_impl.cc:114] Feature Num: 19
+I20260317 11:52:25.148624 2781250 factory.cc:134] Registered 56 feature functions
+I20260317 11:52:25.148911 2781250 fg_handler_impl.cc:214] Parsed 19 features.
+I20260317 11:52:25.148933 2781250 fg_handler.cc:86] FgHandler (1) initialized ok, version: 1.0.1
+I20260317 11:52:25.210618 2781312 fg_handler.cc:19] Created executor for FgHandler(1) with 1 threads
+[2026-03-17 11:52:26,582][INFO] Predicting: 14it [14.26it/s] 
+[2026-03-17 11:52:27,617][INFO] Predicting: 37it [22.22it/s] 
+[2026-03-17 11:52:28,660][INFO] Predicting: 58it [20.13it/s] 
+[2026-03-17 11:52:29,727][INFO] Predicting: 80it [20.63it/s] 
+[2026-03-17 11:52:30,757][INFO] Predicting: 101it [20.39it/s] 
+[2026-03-17 11:52:31,764][INFO] Predicting: 122it [20.85it/s] 
+[2026-03-17 11:52:32,767][INFO] Predicting: 144it [21.92it/s] 
+[2026-03-17 11:52:33,775][INFO] Predicting: 165it [20.85it/s] 
+[2026-03-17 11:52:34,816][INFO] Predicting: 186it [20.16it/s] 
+[2026-03-17 11:52:35,902][INFO] Predicting: 209it [21.17it/s] 
+[2026-03-17 11:52:36,963][INFO] Predicting: 231it [20.74it/s] 
+[2026-03-17 11:52:37,969][INFO] Predicting: 252it [20.88it/s] 
+[2026-03-17 11:52:39,017][INFO] Predicting: 274it [20.99it/s] 
+[2026-03-17 11:52:40,072][INFO] Predicting: 296it [20.86it/s] 
+[2026-03-17 11:52:41,120][INFO] Predicting: 318it [20.98it/s] 
+[2026-03-17 11:52:42,129][INFO] Predicting: 340it [21.81it/s] 
+[2026-03-17 11:52:43,162][INFO] Predicting: 361it [20.32it/s] 
+[2026-03-17 11:52:44,164][INFO] Predicting: 382it [20.95it/s] 
+[2026-03-17 11:52:45,135][INFO] Predict Finished.
+I20260317 11:52:45.155550 2781250 fg_handler.cc:27] Destroy FgHandler (1)
+I20260317 11:52:45.155660 2781250 fg_handler.cc:38] Active custom op count: 0
+I20260317 11:52:46.127022 2781250 dl_loader.cc:259] ~DLLoader called, this=0x1518a8afdc98
+I20260317 11:52:46.127080 2781250 dl_loader.cc:241] cleanup all loaded libraries: 0
+I20260317 11:52:46.127097 2781250 dl_loader.cc:259] ~DLLoader called, this=0x1518a3ffa938
+I20260317 11:52:46.127101 2781250 dl_loader.cc:241] cleanup all loaded libraries: 0

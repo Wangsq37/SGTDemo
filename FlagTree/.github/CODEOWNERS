@@ -1,0 +1,16 @@
+# These owners will be the default owners for everything in
+# the repo. Unless a later match takes precedence,
+# @global-owner1 and @global-owner2 will be requested for
+# review when someone opens a pull request.
+
+* @menchunlei @zhzhcookie @sunnycase @hxl0809 @i3wanna2 @Galaxy1458 @sgjzfzzf
+
+# --------
+# Setup
+# --------
+python/setup.py @Galaxy1458
+python/setup_tools/** @Galaxy1458
+
+# -----------
+# third_party
+# -----------

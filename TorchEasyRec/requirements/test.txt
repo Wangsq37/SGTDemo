@@ -1,0 +1,5 @@
+alibabacloud-alikafka20190916
+hypothesis
+parameterized
+pre-commit
+pyre-check==0.9.25
